@@ -1,0 +1,15 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 22 Sep 2025 10:56:05 at https://ekash.pixcelsthemes.com/livepreview/ekash/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://ekash.pixcelsthemes.com/livepreview/ekash/index.html
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F  -%F  -%l "en, *" https://ekash.pixcelsthemes.com/livepreview/ekash/index.html -O1 "E:\xampp\htdocs\New folder\bank_management_admin_panel" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://ekash.pixcelsthemes.com/livepreview/ekash/index.html )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:56:27	Error: 	"Not Found" (404) at link https://ekash.pixcelsthemes.com/images/1.jpg (from https://ekash.pixcelsthemes.com/livepreview/ekash/css/style.css)
+10:56:28	Error: 	"Not Found" (404) at link https://ekash.pixcelsthemes.com/images/logo-white.png (from https://ekash.pixcelsthemes.com/livepreview/ekash/signin.html)
+10:56:31	Error: 	"Not Found" (404) at link https://ekash.pixcelsthemes.com/livepreview/ekash/front.jpg (from https://ekash.pixcelsthemes.com/livepreview/ekash/id-front-and-back-upload.html)
+10:56:31	Error: 	"Not Found" (404) at link https://ekash.pixcelsthemes.com/livepreview/ekash/back.jpg (from https://ekash.pixcelsthemes.com/livepreview/ekash/id-front-and-back-upload.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 26 seconds : 98 links scanned, 93 files written (9399986 bytes overall) [5483358 bytes received at 210898 bytes/sec], 6175541 bytes transferred using HTTP compression in 71 files, ratio 35%, 24.5 requests per connection
+(4 errors, 0 warnings, 0 messages)
